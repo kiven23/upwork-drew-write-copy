@@ -1,20 +1,65 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# One-Page Website
 
-# Run and deploy your AI Studio app
+This project contains the source code for a responsive one-page marketing website.
 
-This contains everything you need to run your app locally.
+## Tech Stack
 
-View your app in AI Studio: https://ai.studio/apps/1e4f412c-d5c0-40d2-b098-d72d222234f1
+- React
+- Vite
+- TypeScript
+- Tailwind CSS
+- Framer Motion
 
-## Run Locally
+## Getting Started
 
-**Prerequisites:**  Node.js
+### Prerequisites
 
+- Node.js 18+
+- npm
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Installation
+
+Clone the repository and install the dependencies:
+
+```bash
+npm install
+```
+
+If your project doesn't use Gemini or any API, you can remove this step.
+
+### Run the Development Server
+
+```bash
+npm run dev
+```
+
+Open your browser and visit:
+
+```
+http://localhost:5173
+```
+
+### Build for Production
+
+```bash
+npm run build
+```
+
+### Preview Production Build
+
+```bash
+npm run preview
+```
+
+## Features
+
+- Responsive layout
+- Mobile-friendly design
+- Smooth scrolling
+- Modern UI
+- Optimized performance
+- Clean component structure
+
+## License
+
+This project was developed for demonstration purposes.
