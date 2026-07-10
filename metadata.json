@@ -1,0 +1,6 @@
+{
+  "name": "Drew Writes Copy",
+  "description": "High-ROI personal finance and fintech copywriting subscriptions by Drew. Professional, human-written, conversion-focused copy delivered in days.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
